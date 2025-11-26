@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;   /* center left-right */
+            align-items: center;       /* center top-bottom */
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        a {
+            text-decoration: none;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border-radius: 5px;
+            display: block;
+        }
+
+        a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<form  action="AdminLogin" method="get">
+    <h2>Admin Dashboard</h2>
+
+    <a href="AddUsers.jsp">Add Users</a>
+    <a href="RemoveUsers.jsp">Remove Users</a>
+    <a href="GetUsersDetails.jsp">Get Users Details</a>
+    <a href="TransactionAllGet.jsp">Transaction All Get</a>
+    <a href="AdminLogin.html">Logout</a>
+
+</form>
+
+</body>
+</html>

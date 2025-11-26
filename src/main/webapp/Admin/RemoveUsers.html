@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Centered Form</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;   /* centers left-right */
+            align-items: center;       /* centers top-bottom */
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+            width: 250px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<form action="src/main/webapp/Admin/RemoveUsers.jsp
+" method="get">
+    <label>Enter Name:</label>
+    <input type="text" name="name" required>
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

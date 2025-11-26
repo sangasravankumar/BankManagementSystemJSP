@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Operations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .button-container {
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 400px;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .action-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            font-size: 16px;
+            color: white;
+            background-color: #6c63ff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover {
+            background-color: #574fd6;
+        }
+
+        /* Different color for Logout button */
+        .logout-btn {
+            background-color: #ff4c4c;
+        }
+
+        .logout-btn:hover {
+            background-color: #e04343;
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container">
+        <h2>Bank Operations</h2>
+        <!-- Using anchor tags with button styling -->
+        <a href="ViewAccountDetails.jsp" class="action-btn">View Account Details</a>
+        <a href="Deposit.jsp" class="action-btn">Deposit Money</a>
+        <a href="Withdraw.jsp" class="action-btn">Withdraw Money</a>
+        <a href="TransactionHistory.jsp" class="action-btn">View Transaction History</a>
+        <a href="TransferMoney.jsp" class="action-btn">Transfer Money</a>
+        <a href="UserLogin.html" class="action-btn logout-btn">Logout</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Management System</title>
+    <style>
+        /* Reset default margin/padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background-color: #6c63ff;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Main content */
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: calc(100% - 120px); /* adjust for header/footer */
+            background: linear-gradient(135deg, #f4f4f9, #e0e0ff);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 80px;
+            font-weight: bold;
+            color: #6c63ff;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .action-btn {
+            display: block;
+            width: 250px;
+            padding: 15px 0;
+            margin: 12px 0;
+            font-size: 18px;
+            color: white;
+            background-color: #6c63ff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover {
+            background-color: #574fd6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6c63ff;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Bank Management System
+    </header>
+
+    <div class="main-container">
+        <div class="logo">BMS</div>
+        <div class="title">BankManagementSystem</div>
+
+        <form action="#" method="get">
+            <a href="./Users/UserLogin.html" class="action-btn"> As UserLogin</a>
+            <a href="AdminLogin.html" class="action-btn"> As AdminLogin</a>
+            <a href="#" class="action-btn">Contact</a>
+        </form>
+    </div>
+
+    <footer>
+        &copy; 2025 Bank Management System. All rights reserved.
+    </footer>
+
+</body>
+</html>
